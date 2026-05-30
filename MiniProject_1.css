@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins",sans-serif;
+ }
+
+ .main_box {
+    background: url("photo.jpg");
+    background-position: center;
+    height:100vh ;
+    background-size:cover;
+}
+ 
+.btn_one i {
+    color: rgb(213, 15, 15);
+    font-size: 30px;
+    font-weight: 700;
+    position: absolute; 
+    left: 16px;
+    top: 15px;
+    line-height: 60px;
+    cursor: pointer;
+    transition:  all 0.3s linear;
+}
+.btn_one i:hover{
+    font-size: 35px;
+}
+
+.sidebar_menu{
+    position: fixed;
+    left: -350px; 
+    height: 100vh;
+    width: 300px;
+    background-color: rgba(0,0,0,0.75);
+    backdrop-filter: blur(8px);
+     /* box-shadow: 0  0 4px(rgba(255,255,255,0.5)); */ 
+    transition: all 0.4s linear;
+
+}
+.logo {
+    /* font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px; */
+    height: 60px;
+    line-height: 60px;
+    text-align:center;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+} 
+
+.logo a{
+    color: aliceblue;
+    text-decoration:double;
+    font-size: 30px;
+    font-weight:bold;
+    text-align:center;
+}
+
+.btn_two i{
+    color: aliceblue;
+    font-size: 25px;
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    cursor: pointer;
+}
+
+.menu{
+    margin-top: 5px;
+}
+
+.menu li{
+    padding: 10px 12px;
+    transition: 0.3s;
+}
+
+.menu li:hover{
+    background: rgba(255,255,255,0.10);
+    width: 150px;
+    border-radius: 10px;
+    transform: translateX(8px);
+}
+
+
+.menu i{
+    color: white;
+    margin-right: 10px;
+}
+
+.menu a {
+    position: absolute;
+    left:50px ;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500; 
+}
+
+.social_media{
+   position: absolute;
+   bottom: 30px;
+   left:70px
+}
+.social_media a{
+    color: white;
+    font-size: 22px;
+    margin: 10px;
+    opacity: 0.7;
+}
+.social_media a:hover{
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.hero{
+    position: absolute;
+    top: 35%;
+    left: 40%;
+    color: white;
+}
+.hero h1{
+    font-size: 50px;
+}
+
+.hero p{
+    margin-top: 15px;
+    font-size: 20px;
+}
+.hero button{
+    margin-top: 15px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+.hero button:hover{
+    background: black;
+    color: white;
+}
+
+#check{
+    display:none;
+}
+
+#check:checked ~ .sidebar_menu{
+    left: 0;
+}
+#check:checked ~ .btn_one i{
+    opacity: 0;
+}
